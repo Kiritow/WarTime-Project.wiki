@@ -3,4 +3,4 @@ Welcome to the WarTime-Project wiki!
 At present, this game contains only **Online Mode**.  
   
 **For Developers**  
-See References for more information.  
+  See References for more information.  
